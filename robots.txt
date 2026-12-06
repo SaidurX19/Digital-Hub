@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://github.io
+Sitemap: https://saidurx19.github.io/Digital-Hub/sitemap.xml
