@@ -948,10 +948,10 @@
                         <h3 data-i18n="bio_sec1_title">Early Life, Origin & Education</h3>
                     </div>
                     <p class="text-slate-300 leading-relaxed text-sm sm:text-base" data-i18n="bio_sec1_p1">
-                        Md. Saidur Rahman (known online as <span class="notranslate">SaidurX19</span>) was born on February 21, 2005, in Assasuni, Satkhira (Khulna), Bangladesh. He started his education at Ashashuni Government Primary School, followed by secondary studies at Ashashuni Alia Madrasa (2016), which shaped his foundation in literature, discipline, and analytical thinking.
+                        Md Saidur Rahman, widely recognized across digital platforms as <span class="notranslate">SaidurX19</span>, was born on February 21, 2005, in the serene, riverside upazila of Assasuni in Satkhira (Khulna), Bangladesh. Growing up amidst the natural beauty of rural Bengal, he developed an early curiosity for both creative expression and modern technology, beginning his formal academic journey at Ashashuni Government Primary School, where he completed his primary education in 2016.
                     </p>
                     <p class="text-slate-300 leading-relaxed text-sm sm:text-base" data-i18n="bio_sec1_p2">
-                        He completed his HSC in Humanities from Ashashuni Government College (2022–2024), where he is currently pursuing his Bachelor's (Honours) degree as of 2026, balancing academics with digital technology and literary pursuits.
+                        Following his primary studies, he enrolled at Ashashuni Alia Madrasa and successfully completed his Dakhil (Secondary) education in 2022—an experience that deeply shaped his foundation in literature, moral discipline, and analytical thinking. Continuing his academic pursuit, he completed his Higher Secondary Certificate (HSC) in Humanities from Ashashuni Government College during the 2023–2024 session, and as of 2026, he is pursuing his Bachelor's (Degree Pass) at the same institution while seamlessly balancing his studies with web development, visual design, and youth literary initiatives.
                     </p>
                 </div>
 
@@ -2420,7 +2420,8 @@
 
             const i18nNodes = document.querySelectorAll('[data-i18n]');
             const langLabelEl = document.getElementById('langLabel');
-            let currentLang = safeGetStorage('site_lang') || 'en';
+            const savedLang = safeGetStorage('site_lang');
+            let currentLang = (savedLang === 'bn' || savedLang === 'en') ? savedLang : 'en';
 
             function updateLanguage(lang, skipDomIfDefault) {
                 currentLang = lang;
